@@ -1,0 +1,22 @@
+{
+  "clips": 4148,
+  "glosses": 184,
+  "signers": 29,
+  "test_signers": [
+    "02",
+    "03",
+    "10",
+    "18"
+  ],
+  "val_signers": [
+    "06",
+    "12",
+    "19"
+  ],
+  "counts": {
+    "train": 2986,
+    "val": 513,
+    "test": 649
+  },
+  "seed": 7
+}

@@ -1,0 +1,58 @@
+{
+  "protocol": "signer-independent: test signers never seen in training or validation",
+  "test_clips": 649,
+  "test_signers": [
+    "02",
+    "03",
+    "10",
+    "18"
+  ],
+  "n_classes": 184,
+  "top1_accuracy": 0.8166409861325116,
+  "top5_accuracy": 0.9429892141756548,
+  "macro_precision": 0.8348688750862665,
+  "macro_recall": 0.8188405797101449,
+  "macro_f1": 0.8114335242052633,
+  "confidence_threshold_tradeoff": {
+    "0.4": {
+      "coverage": 0.8412942989214176,
+      "accuracy_on_accepted": 0.8864468864468864
+    },
+    "0.5": {
+      "coverage": 0.765793528505393,
+      "accuracy_on_accepted": 0.9134808853118712
+    },
+    "0.6": {
+      "coverage": 0.6810477657935285,
+      "accuracy_on_accepted": 0.9343891402714932
+    },
+    "0.7": {
+      "coverage": 0.5932203389830508,
+      "accuracy_on_accepted": 0.9454545454545454
+    },
+    "0.8": {
+      "coverage": 0.46070878274268107,
+      "accuracy_on_accepted": 0.9531772575250836
+    },
+    "0.9": {
+      "coverage": 0.3020030816640986,
+      "accuracy_on_accepted": 0.9438775510204082
+    }
+  },
+  "per_signer_top1": {
+    "02": 0.8315217391304348,
+    "03": 0.8260869565217391,
+    "10": 0.7426900584795322,
+    "18": 0.8909090909090909
+  },
+  "ensemble_members": 3,
+  "single_model_top1": {
+    "s0": 0.8089368258859785,
+    "s1": 0.7765793528505393,
+    "s2": 0.7750385208012327
+  },
+  "onnx_vs_torch_max_abs_logit_diff": 4.291534423828125e-06,
+  "latency_ms_onnx_ensemble_per_sign_median_this_machine": 1.8625889999839274,
+  "latency_ms_feature_build_median_this_machine": 0.4364999999779684,
+  "note": "Isolated-word classification of 184 TSL-ONE-S glosses. Sequence accuracy, WER and translation quality are NOT measured: no public continuous/sentence TSL data was used."
+}

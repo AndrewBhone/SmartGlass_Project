@@ -1,0 +1,6 @@
+data/raw/
+data/processed/*.npz
+models/checkpoints/last_*.pt
+models/checkpoints/*ho*
+.venv/
+__pycache__/

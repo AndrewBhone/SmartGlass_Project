@@ -1,0 +1,8 @@
+# Runtime (Windows 10/11, Python 3.12, CPU only)
+mediapipe>=0.10.14
+opencv-contrib-python>=4.8
+numpy>=1.26
+onnxruntime>=1.18
+PyQt6>=6.6
+requests>=2.31
+pytest>=8.0

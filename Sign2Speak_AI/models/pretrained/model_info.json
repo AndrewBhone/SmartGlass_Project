@@ -1,0 +1,7 @@
+{
+  "name": "Sign2Speak SignNet ensemble x3 (TSL-ONE-S, 184 glosses)",
+  "seq_len": 32,
+  "n_features": 322,
+  "source_dataset": "TSL-ONE-S (https://tsl-one.github.io) \u2013 non-commercial research data; check its terms before any commercial use",
+  "hand_order": "left hand then right hand, in a NON-mirrored camera image"
+}
